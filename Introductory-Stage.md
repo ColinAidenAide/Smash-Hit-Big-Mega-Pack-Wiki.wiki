@@ -1,3 +1,3 @@
 The introductory stage consists of 3 stages plus the custom segments.
 
-New features: Pyramidal crystals, brick walls, sliding glass panes, transformational crystals, mixed crystals, star-shaped crystals, prism crystals, stick crystals, hexagon-shaped crystals, floating cube crystals, weird transformational crystals, glass bars, brick walls, shifting propellers.
+New features: Pyramidal crystals, brick walls, sliding glass panes, transformational crystals, mixed crystals, star-shaped crystals, prism crystals, stick crystals, hexagon-shaped crystals, floating cube crystals, weird transformational crystals, glass bars, brick walls, shifting propellers, fight against matryoshka, three triple cells, single, triple and quintuple cell, and two quintuple cell, Explosive ball power-up prior to boss fights, Unlimited balls power-up prior to boss fights.
