@@ -8,7 +8,7 @@ Room 1 (midnight)
 
 There are harmless DNA strands around the room.
 
-A stationary glass block.
-Two pyramidal crystals and a moving glass column.
-Four pyramidal crystals and a moving glass column.
-Three pyramidal crystals on elevators.
+1. A stationary glass block.
+1. Two pyramidal crystals and a moving glass column.
+1. Four pyramidal crystals and a moving glass column.
+1. Three pyramidal crystals on elevators.
